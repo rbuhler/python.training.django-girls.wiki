@@ -13,7 +13,6 @@
 
 ## Code Editor
 ### Codeanywhere
-- _OnLine version_.
 - User and password or via GitHub
 - [https://codeanywhere.com](https://codeanywhere.com/editor/#)
 
