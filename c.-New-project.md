@@ -10,7 +10,7 @@
 
 * Change Settings
 
-| settings.py                                        |
+| _mysite/settings.py_                               |
 |----------------------------------------------------|
 | **TIME_ZONE** = 'America/Sao_Paulo'                |
 | **ALLOWED_HOSTS** = \['127.0.0.1', '.pythonanywhere.com'\] |
@@ -28,4 +28,58 @@
 or
 (myvenv) ~/djangogirls$ python manage.py runserver 0:8000
 ````
+
+# [Django models](https://tutorial.djangogirls.org/en/django_models/)
+* Creating an application
+````
+(myvenv) ~/djangogirls$ python manage.py startapp blog
+````
+
+* Add app to Django project (_mysite/settings.py_)
+```python
+INSTALLED_APPS = [                                 
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'blog',
+]                                                      
+````
+
+* Creating a blog post model
+_blog/models.py_
+```python
+from django.db import models
+from django.utils import timezone
+
+
+class Post(models.Model):
+    author = models.ForeignKey('auth.User')
+    title = models.CharField(max_length=200)
+    text = models.TextField()
+    created_date = models.DateTimeField(
+            default=timezone.now)
+    published_date = models.DateTimeField(
+            blank=True, null=True)
+
+    def publish(self):
+        self.published_date = timezone.now()
+        self.save()
+
+    def __str__(self):
+        return self.title
+````
+* [Model fields](https://docs.djangoproject.com/en/1.10/ref/models/fields/#field-types)
+
+
+* Create tables for models in your database
+```python
+(myvenv) ~/djangogirls$ python manage.py makemigrations blog
+(myvenv) ~/djangogirls$ python manage.py migrate blog
+````
+
+
+
 
