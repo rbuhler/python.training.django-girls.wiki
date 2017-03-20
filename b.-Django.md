@@ -1,6 +1,6 @@
-# [What is Django?]()
+# [What is Django?](https://tutorial.djangogirls.org/en/django/)
 
-# [Django installation]()
+# [Django installation](https://tutorial.djangogirls.org/en/django_installation/)
 
 - [Geeks and Girls Carrots](https://github.com/ggcarrots/django-carrots)
 - [Free Django Tutorial](http://django-marcador.keimlink.de/)
