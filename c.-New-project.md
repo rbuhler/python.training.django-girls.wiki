@@ -75,11 +75,7 @@ class Post(models.Model):
 
 
 * Create tables for models in your database
-```python
+````
 (myvenv) ~/djangogirls$ python manage.py makemigrations blog
 (myvenv) ~/djangogirls$ python manage.py migrate blog
 ````
-
-
-
-
