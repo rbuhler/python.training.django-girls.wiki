@@ -18,7 +18,7 @@ $ source myvenv/bin/activate
 (myvenv) ~$ pip install --upgrade pip
 (myvenv) ~$ pip install django~=1.10.0
 ````
-- [IntelliJ - Code editor](https://www.jetbrains.com/idea/)
+
 - [Guthub](https://github.com/)
 - [Pythonanywhere](https://www.pythonanywhere.com)
 
@@ -35,7 +35,66 @@ $ source myvenv/bin/activate
 
 # [Python Installation](https://tutorial.djangogirls.org/en/python_installation/)
 
+- [Youtube - Installing Python & Code Editr](https://www.youtube.com/watch?v=pVTaqzKZCdA)
+- [Geeks and Girls Carrots ](https://github.com/ggcarrots/django-carrots)
+
+´´´
+$ python3 --version
+Python 3.5.1
+´´´
+
 # [Code Editor](https://tutorial.djangogirls.org/en/code_editor/)
+
+-[Youtube - Installing Python & Code Editor](https://www.youtube.com/watch?v=pVTaqzKZCdA&t=4m43s)
+
+- Options
+ - [Gedit](https://wiki.gnome.org/Apps/Gedit#Download)
+ - [Sublime](https://www.sublimetext.com/3)
+ - [Atom](https://atom.io/)
+ - [IntelliJ](https://www.jetbrains.com/idea/)
+
 
 # [Introduction to Python](https://tutorial.djangogirls.org/en/python_introduction/)
 
+- [Youtube - Python Basics: Integers, Strings, Lists, Variables and Errors](https://www.youtube.com/watch?v=MO63L4s-20U)
+- [Geek Girls Carrots](https://github.com/ggcarrots/django-carrots)
+
+* Python commands
+´´´´
+>>> 2 + 3
+5
+´´´´
+* Strings;
+´´´´
+>>> "Hi there " + "Ola"
+'Hi there Ola'
+´´´´
+* Errors
+´´´´
+>>> len(304023)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: object of type 'int' has no len()
+´´´´
+* Variables
+´´´´
+>>> name = "Sonja"
+>>> name
+'Sonja'
+´´´´
+* Lists
+´´´´
+>>> lottery = [3, 42, 12, 19, 30, 59]
+>>> lottery.sort()
+>>> print(lottery)
+[3, 12, 19, 30, 42, 59]
+´´´´
+* Dictionaries
+´´´´
+>>> participant = {'name': 'Ola', 'country': 'Poland', 'favorite_numbers': [7, 42, 92]}
+>>> participant['favorite_language'] = 'Python'
+>>> participant.pop('favorite_numbers')
+>>> participant
+{'country': 'Poland', 'favorite_language': 'Python', 'name': 'Ola'}
+´´´´
+* Compare things
