@@ -72,3 +72,5 @@ Python 3.5.1
 * Comments
 
 - [Youtube - Own Functions](https://www.youtube.com/watch?v=5owr-6suOl0)
+
+* Loops
