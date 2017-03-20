@@ -79,3 +79,22 @@ class Post(models.Model):
 (myvenv) ~/djangogirls$ python manage.py makemigrations blog
 (myvenv) ~/djangogirls$ python manage.py migrate blog
 ````
+
+# [Django Admin](https://tutorial.djangogirls.org/en/django_admin/)
+
+_blog/admin.py_
+```python
+from django.contrib import admin
+from .models import Post
+
+admin.site.register(Post)
+````
+
+Command line:
+````
+(myvenv) ~/djangogirls$ python manage.py createsuperuser
+(myvenv) ~/djangogirls$ python manage.py runserver
+````
+[http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
+
+[Django admin - Documentatinon](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/)
