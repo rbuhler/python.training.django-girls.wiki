@@ -2,6 +2,7 @@
 - [https://djangogirls.org](https://djangogirls.org/)
 
 ## Tutorials
+- [English/US](https://tutorial.djangogirls.org/en/)
 - [Portuguese/BR](https://tutorial.djangogirls.org/pt/)
 
 # Keep in mind
