@@ -9,9 +9,6 @@
 - [django-carrots](https://github.com/ggcarrots/django-carrots)
 - [Basic Django Tutorial](http://django-marcador.keimlink.de/)
 ````
-$ python3 --version
-$ mkdir djangogirls
-$ cd djangogirls
 $ python3 -m venv myvenv
 $ source myvenv/bin/activate
 
