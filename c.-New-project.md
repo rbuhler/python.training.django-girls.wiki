@@ -30,6 +30,7 @@ or
 ````
 
 # [Django models](https://tutorial.djangogirls.org/en/django_models/)
+* [djangoproject - models](https://docs.djangoproject.com/en/1.10/topics/db/models/)
 * Creating an application
 ````
 (myvenv) ~/djangogirls$ python manage.py startapp blog
