@@ -98,4 +98,4 @@ Command line:
 ````
 [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
 
-[Django admin - Documentatinon](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/)
+[Django admin - Documentation](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/)
