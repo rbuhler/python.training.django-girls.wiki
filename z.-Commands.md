@@ -7,8 +7,12 @@ http://DjangoGirls-rbuhler.codeanyapp.com:8000
 
 ````
 VIRTUAL ENVIRONMENT
-pip install --upgrade pip
-pip install django~=1.10.0
+python3 -m venv myvenv
+source myvenv/bin/activate
+
+     INSTALATION
+     pip install --upgrade pip
+     pip install django~=1.10.0
 
 PORT HANGED
 netstat -vanp tcp | grep 8000
