@@ -6,9 +6,18 @@ http://DjangoGirls-rbuhler.codeanyapp.com:8000
 
 
 ````
+VIRTUAL ENVIRONMENT
+pip install --upgrade pip
+pip install django~=1.10.0
+
+PORT HANGED
 netstat -vanp tcp | grep 8000
 lsof -i tcp:8000
 kill -9 <PID>
+
+MODELS
+python manage.py makemigrations <APP>
+python manage.py migrate <APP>
 
 from facts.models import Product
 from facts.models import NutriFact
