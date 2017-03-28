@@ -20,7 +20,7 @@ source myvenv/bin/activate
 
      SERVER
      python manage.py createsuperuser
-     python manage.py startapp blog
+     python manage.py startapp <APP>
 
 PORT HANGED
 netstat -vanp tcp | grep 8000
