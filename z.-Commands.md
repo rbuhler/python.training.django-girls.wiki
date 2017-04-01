@@ -7,20 +7,31 @@ http://DjangoGirls-rbuhler.codeanyapp.com:8000
 
 ````
 VIRTUAL ENVIRONMENT
-python3 -m venv myvenv
-source myvenv/bin/activate
+$ python3 -m venv myvenv
+$ source myvenv/bin/activate
 
-     INSTALATION
-     pip install --upgrade pip
-     pip install django~=1.10.0
+PIP AND DJANGO
+(myvenv) ~$ pip install --upgrade pip
+(myvenv) ~$ pip install django~=1.10.0
 
-     MODELS
-     python manage.py makemigrations <APP>
-     python manage.py migrate <APP>
+PROJECT
+(myvenv) ~$ django-admin startproject mysite .
 
-     SERVER
-     python manage.py createsuperuser
-     python manage.py startapp <APP>
+DATA BASE
+(myvenv) ~$ python manage.py migrate
+
+APPLICATION
+(myvenv) ~$ python manage.py startapp <APP>
+
+APPLICATION DB
+(myvenv) ~$ python manage.py makemigrations <APP>
+(myvenv) ~$ python manage.py migrate blog <APP>
+
+USER
+(myvenv) ~$ python manage.py createsuperuser
+
+SERVER
+(myvenv) ~$ python manage.py runserver
 
 PORT HANGED
 netstat -vanp tcp | grep 8000
