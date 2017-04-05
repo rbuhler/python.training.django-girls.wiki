@@ -33,6 +33,11 @@ USER
 SERVER
 (myvenv) ~$ python manage.py runserver
 
+MISCELLANEOUS
+
+QUERY SET
+$ python manage.py shell
+
 PORT HANGED
 netstat -vanp tcp | grep 8000
 lsof -i tcp:8000
