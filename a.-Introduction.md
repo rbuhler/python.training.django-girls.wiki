@@ -3,22 +3,6 @@
 - [django-girls](https://djangogirls.org/)
 - [Youtube](https://www.youtube.com/channel/UC0hNd2uW8jTR5K3KBzRuG2A/feed)
 
-# [Installation](https://tutorial.djangogirls.org/en/installation/)
-
-- [Phyton](https://www.python.org/)
-- [django-carrots](https://github.com/ggcarrots/django-carrots)
-- [Basic Django Tutorial](http://django-marcador.keimlink.de/)
-````
-$ python3 -m venv myvenv
-$ source myvenv/bin/activate
-
-(myvenv) ~$ pip install --upgrade pip
-(myvenv) ~$ pip install django~=1.10.0
-````
-
-- [Guthub](https://github.com/)
-- [Pythonanywhere](https://www.pythonanywhere.com)
-
 # [How Internet Works](https://tutorial.djangogirls.org/en/how_the_internet_works/)
 
 - [Youtube - How Internet Works](https://www.youtube.com/watch?v=oM9yAA09wdc)
