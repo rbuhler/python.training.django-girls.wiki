@@ -20,7 +20,7 @@
 - [Geeks and Girls Carrots ](https://github.com/ggcarrots/django-carrots)
 
 ````
-$ python3 --version
+$ python --version
 Python 3.5.1
 ````
 
