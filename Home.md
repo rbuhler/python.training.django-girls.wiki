@@ -18,8 +18,9 @@
 - [https://codeanywhere.com](https://codeanywhere.com/editor/#)
 
 ### IntelliJ
-- _Desktop version_
 - [https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)
+### Sublime
+- [https://www.sublimetext.com/3](https://www.sublimetext.com/3)
 
 ## Python WebHost
 ### Pythonanywhere
