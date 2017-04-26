@@ -16,6 +16,7 @@
 
 # [Python Installation](https://tutorial.djangogirls.org/en/python_installation/)
 
+-[https://www.python.org/](https://www.python.org/)
 - [Youtube - Installing Python & Code Editr](https://www.youtube.com/watch?v=pVTaqzKZCdA)
 - [Geeks and Girls Carrots ](https://github.com/ggcarrots/django-carrots)
 
